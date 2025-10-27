@@ -4,11 +4,11 @@
 
 # Задание 1
 
-![Ответ на задание 1](https://github.com/Francotirado/devops-2/blob/main/img/1.jpg)
+![Ответ на задание 1](https://github.com/Francotirado/devops-3/blob/main/img/1.jpg)
 
 Согласно указанному .gitignore допустимо хранить личную или секретную информацию в файле personal.auto.tfvars
 
-![Ответ на задание 2](https://github.com/Francotirado/devops-2/blob/main/img/2.jpg)
+![Ответ на задание 2](https://github.com/Francotirado/devops-3/blob/main/img/2.jpg)
 
 `random_string = nT9zEaGDXBkPo4zG`
 
@@ -42,21 +42,21 @@
 │ A managed resource "random_password" "random_string_FAKE" has not been declared in the root module.
 ```
 
-![Ответ на задание 3](https://github.com/Francotirado/devops-2/blob/main/img/3.jpg)
+![Ответ на задание 3](https://github.com/Francotirado/devops-3/blob/main/img/3.jpg)
 
-![Ответ на задание 4](https://github.com/Francotirado/devops-2/blob/main/img/4.jpg)
+![Ответ на задание 4](https://github.com/Francotirado/devops-3/blob/main/img/4.jpg)
 
 Опасность использования ключа `-auto-approve` заключается в том, что новая версия кода применится автоматически без валидации, что может привести к потере данных
 
 Пригодиться этот ключ может в случае, если мы уверены в том, что необходимо применить изменения. Это позволит автоматически принять все изменения без ручных подтверждений
 
-![Ответ на задание 5](https://github.com/Francotirado/devops-2/blob/main/img/5.jpg)
+![Ответ на задание 5](https://github.com/Francotirado/devops-3/blob/main/img/5.jpg)
 
-![Ответ на задание 6](https://github.com/Francotirado/devops-2/blob/main/img/6.jpg)
+![Ответ на задание 6](https://github.com/Francotirado/devops-3/blob/main/img/6.jpg)
 
-![Ответ на задание 7](https://github.com/Francotirado/devops-2/blob/main/img/7.jpg)
+![Ответ на задание 7](https://github.com/Francotirado/devops-3/blob/main/img/7.jpg)
 
-![Ответ на задание 8](https://github.com/Francotirado/devops-2/blob/main/img/8.jpg)
+![Ответ на задание 8](https://github.com/Francotirado/devops-3/blob/main/img/8.jpg)
 
 Образ был сохранен из-за включенного в блок `docker_image` параметр `keep_locally = true`
 
